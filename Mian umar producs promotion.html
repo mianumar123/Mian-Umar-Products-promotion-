@@ -1,0 +1,1235 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mian Umar Promotions provides a complete educational guide to product promotion, its methods, benefits and marketing strategies.">
+<meta name="theme-color" content="#102c4c">
+<title>Mian Umar Promotions | Product Promotion Guide</title>
+
+<style>
+:root {
+  --navy:#102c4c;
+  --blue:#1769aa;
+  --light-blue:#eaf3fc;
+  --gold:#e9b84c;
+  --white:#ffffff;
+  --bg:#f6f8fb;
+  --text:#1c2c40;
+  --muted:#64748b;
+  --border:#e2e8f0;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html { scroll-behavior:smooth; }
+
+body {
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.7;
+}
+
+a { text-decoration:none; }
+
+.container {
+  width:min(1120px,92%);
+  margin:auto;
+}
+
+header {
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:white;
+  border-bottom:1px solid var(--border);
+}
+
+.navbar {
+  min-height:75px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.logo {
+  color:var(--navy);
+  font-size:20px;
+  font-weight:800;
+  line-height:1.2;
+}
+
+.logo span { color:var(--blue); }
+
+.nav-links {
+  display:flex;
+  list-style:none;
+  align-items:center;
+  gap:22px;
+}
+
+.nav-links a {
+  color:var(--text);
+  font-size:13px;
+  font-weight:700;
+}
+
+.nav-links a:hover { color:var(--blue); }
+
+.menu-btn {
+  display:none;
+  background:none;
+  border:0;
+  font-size:26px;
+}
+
+.hero {
+  background:linear-gradient(120deg,#0c2542,#174f83);
+  color:white;
+  padding:100px 0;
+}
+
+.hero-content { max-width:780px; }
+
+.eyebrow {
+  display:inline-block;
+  background:rgba(255,255,255,.12);
+  color:#f6d78d;
+  padding:7px 15px;
+  border-radius:30px;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:1.5px;
+  margin-bottom:20px;
+}
+
+.hero h1 {
+  font-size:clamp(38px,6vw,65px);
+  line-height:1.15;
+  margin-bottom:22px;
+}
+
+.hero h1 span { color:var(--gold); }
+
+.hero p {
+  max-width:680px;
+  color:#dce9f7;
+  font-size:17px;
+  margin-bottom:30px;
+}
+
+.btn {
+  display:inline-block;
+  padding:12px 23px;
+  border-radius:6px;
+  font-weight:700;
+  font-size:14px;
+  transition:.2s;
+}
+
+.btn:hover { transform:translateY(-2px); }
+
+.btn-gold {
+  background:var(--gold);
+  color:var(--navy);
+}
+
+.btn-outline {
+  border:1px solid white;
+  color:white;
+  margin-left:8px;
+}
+
+.section { padding:75px 0; }
+
+.section-heading {
+  max-width:750px;
+  margin:0 auto 38px;
+  text-align:center;
+}
+
+.section-heading h2 {
+  color:var(--navy);
+  font-size:32px;
+  margin-bottom:10px;
+}
+
+.section-heading p { color:var(--muted); }
+
+.label {
+  color:var(--blue);
+  font-weight:800;
+  letter-spacing:1.3px;
+  font-size:12px;
+}
+
+.intro-grid {
+  display:grid;
+  grid-template-columns:1.15fr .85fr;
+  gap:35px;
+  align-items:center;
+}
+
+.intro-text h2 {
+  font-size:34px;
+  color:var(--navy);
+  margin:12px 0;
+}
+
+.intro-text p {
+  color:var(--muted);
+  margin-bottom:15px;
+}
+
+.definition-card {
+  background:var(--navy);
+  color:white;
+  padding:32px;
+  border-radius:14px;
+  border-bottom:5px solid var(--gold);
+}
+
+.definition-card h3 {
+  color:var(--gold);
+  margin-bottom:15px;
+  font-size:22px;
+}
+
+.definition-card p { color:#e2eaf4; }
+
+.info-strip {
+  margin-top:35px;
+  background:var(--light-blue);
+  padding:23px;
+  border-left:4px solid var(--blue);
+  border-radius:7px;
+}
+
+.info-strip strong { color:var(--navy); }
+
+.methods-section { background:white; }
+
+.method-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.method-card {
+  padding:25px;
+  border:1px solid var(--border);
+  background:white;
+  border-radius:12px;
+  transition:.2s;
+}
+
+.method-card:hover {
+  transform:translateY(-4px);
+  box-shadow:0 10px 25px rgba(16,44,76,.08);
+  border-color:#a7c9e9;
+}
+
+.method-icon {
+  width:49px;
+  height:49px;
+  display:grid;
+  place-items:center;
+  background:var(--light-blue);
+  border-radius:10px;
+  font-size:25px;
+  margin-bottom:16px;
+}
+
+.method-card h3 {
+  font-size:18px;
+  color:var(--navy);
+  margin-bottom:10px;
+}
+
+.method-card p {
+  font-size:14px;
+  color:var(--muted);
+}
+
+.example {
+  margin-top:14px;
+  padding-top:12px;
+  border-top:1px solid var(--border);
+  font-size:13px;
+  color:var(--blue);
+}
+
+.steps-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:18px;
+}
+
+.step-card {
+  background:white;
+  border:1px solid var(--border);
+  padding:22px;
+  border-radius:10px;
+  display:flex;
+  gap:17px;
+}
+
+.step-number {
+  min-width:38px;
+  height:38px;
+  display:grid;
+  place-items:center;
+  background:var(--navy);
+  color:white;
+  border-radius:50%;
+  font-weight:bold;
+}
+
+.step-card h3 {
+  color:var(--navy);
+  margin-bottom:5px;
+}
+
+.step-card p {
+  color:var(--muted);
+  font-size:14px;
+}
+
+.benefits-section { background:#eaf2fa; }
+
+.benefits-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+
+.benefit-card {
+  background:white;
+  padding:24px;
+  border-radius:10px;
+}
+
+.benefit-card h3 {
+  color:var(--navy);
+  margin:8px 0;
+  font-size:17px;
+}
+
+.benefit-card p {
+  font-size:14px;
+  color:var(--muted);
+}
+
+.benefit-icon { font-size:27px; }
+
+.audience-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:25px;
+}
+
+.audience-card {
+  background:white;
+  border:1px solid var(--border);
+  padding:28px;
+  border-radius:12px;
+}
+
+.audience-card h3 {
+  color:var(--navy);
+  margin-bottom:15px;
+}
+
+.audience-card ul {
+  padding-left:20px;
+  color:var(--muted);
+}
+
+.audience-card li { margin:8px 0; }
+
+.responsible {
+  background:#fff8e9;
+  border:1px solid #f1dfb7;
+  border-radius:12px;
+  padding:27px;
+  margin-top:30px;
+}
+
+.responsible h3 { color:#73501b; }
+.responsible p { color:#705e3f; margin-top:8px; }
+
+.owner-section {
+  background:linear-gradient(120deg,#102c4c,#174f83);
+  color:white;
+}
+
+.owner-card {
+  max-width:760px;
+  margin:auto;
+  text-align:center;
+  padding:35px;
+}
+
+.owner-avatar {
+  width:100px;
+  height:100px;
+  border-radius:50%;
+  background:var(--gold);
+  color:var(--navy);
+  display:grid;
+  place-items:center;
+  font-size:35px;
+  font-weight:800;
+  margin:0 auto 20px;
+}
+
+.owner-card h2 {
+  font-size:31px;
+  margin:8px 0;
+}
+
+.owner-card .owner-title {
+  color:#f5d68f;
+  font-weight:700;
+}
+
+.owner-card p {
+  color:#dce9f7;
+  margin-top:15px;
+}
+
+.contact-section { background:white; }
+
+.contact-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px;
+}
+
+.contact-card {
+  background:var(--bg);
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:28px;
+}
+
+.contact-card h3 {
+  color:var(--navy);
+  margin-bottom:18px;
+}
+
+.contact-item {
+  display:flex;
+  gap:13px;
+  align-items:flex-start;
+  margin:17px 0;
+}
+
+.contact-item .icon { font-size:22px; }
+
+.contact-item p {
+  color:var(--muted);
+  font-size:13px;
+}
+
+.contact-item a {
+  color:var(--blue);
+  font-weight:700;
+  word-break:break-word;
+}
+
+.social-links {
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:20px;
+}
+
+.social-links a {
+  background:var(--navy);
+  color:white;
+  padding:10px 15px;
+  border-radius:6px;
+  font-size:13px;
+  font-weight:700;
+}
+
+.social-links a:hover { background:var(--blue); }
+
+footer {
+  background:#0b2038;
+  color:white;
+  padding:30px 0;
+  text-align:center;
+}
+
+footer p {
+  color:#b8c9dc;
+  font-size:13px;
+  margin:5px 0;
+}
+
+.back-top {
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:var(--blue);
+  color:white;
+  border:0;
+  border-radius:50%;
+  width:43px;
+  height:43px;
+  font-size:20px;
+  display:none;
+  cursor:pointer;
+}
+
+.back-top.show { display:block; }
+
+@media(max-width:900px) {
+  .nav-links { gap:12px; }
+  .nav-links a { font-size:12px; }
+  .method-grid,.benefits-grid { grid-template-columns:repeat(2,1fr); }
+}
+
+@media(max-width:650px) {
+  .navbar { flex-wrap:wrap; padding:14px 0; }
+  .menu-btn { display:block; }
+  .nav-links {
+    display:none;
+    width:100%;
+    flex-direction:column;
+    align-items:flex-start;
+    padding:12px 0;
+  }
+  .nav-links.open { display:flex; }
+  .hero { padding:70px 0; }
+  .section { padding:55px 0; }
+  .intro-grid,.contact-grid,.audience-grid { grid-template-columns:1fr; }
+  .method-grid,.benefits-grid,.steps-grid { grid-template-columns:1fr; }
+  .section-heading h2 { font-size:27px; }
+  .intro-text h2 { font-size:28px; }
+  .owner-card { padding:20px; }
+  .btn-outline { margin:10px 0 0; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container navbar">
+    <a class="logo" href="#home">
+      MIAN UMAR<br><span>PROMOTIONS</span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#definition">What Is It?</a></li>
+      <li><a href="#methods">Methods</a></li>
+      <li><a href="#process">How It Works</a></li>
+      <li><a href="#benefits">Benefits</a></li>
+      <li><a href="#owner">Owner</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+      <span class="eyebrow">PRODUCT PROMOTION & MARKETING GUIDE</span>
+
+      <h1>Understand Product Promotion.
+        <span>Promote With Purpose.</span>
+      </h1>
+
+      <p>
+        Welcome to Mian Umar Promotions, an educational and
+        informational platform dedicated to explaining product
+        promotion, its different methods, practical strategies
+        and benefits for businesses.
+      </p>
+
+      <a href="#definition" class="btn btn-gold">
+        Explore The Guide →
+      </a>
+
+      <a href="#methods" class="btn btn-outline">
+        Discover Promotion Methods
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT IS PRODUCT PROMOTION -->
+
+<section class="section" id="definition">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="label">INTRODUCTION</span>
+      <h2>What Is Product Promotion?</h2>
+      <p>Understanding the meaning and purpose of product promotion.</p>
+    </div>
+
+    <div class="intro-grid">
+
+      <div class="intro-text">
+        <h2>Introducing Products To The Right Audience</h2>
+
+        <p>
+          Product promotion is a marketing activity used by
+          businesses to communicate information about their
+          products to potential customers.
+        </p>
+
+        <p>
+          Its purpose is to create awareness, explain product
+          features, communicate value, attract customer interest
+          and encourage purchasing decisions.
+        </p>
+
+        <p>
+          Businesses use different promotional techniques,
+          including advertising, social media marketing,
+          public relations, sales promotions and personal selling.
+        </p>
+
+        <p>
+          Product promotion is an important part of the
+          promotional element of the marketing mix.
+        </p>
+      </div>
+
+      <div class="definition-card">
+        <h3>Simple Definition</h3>
+
+        <p>
+          Product promotion is the process of informing,
+          attracting and persuading potential customers
+          through different marketing communication methods
+          to create interest in a product.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="info-strip">
+      <strong>Remember:</strong>
+      Product promotion is not limited to advertising.
+      It includes several communication methods that help
+      businesses build relationships with their target audience.
+    </div>
+
+  </div>
+</section>
+
+<!-- METHODS -->
+
+<section class="section methods-section" id="methods">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="label">PROMOTIONAL STRATEGIES</span>
+      <h2>Methods Of Product Promotion</h2>
+      <p>
+        There are several ways businesses can promote
+        their products. The following are important methods.
+      </p>
+    </div>
+
+    <div class="method-grid">
+
+      <article class="method-card">
+        <div class="method-icon">📺</div>
+        <h3>1. Advertising</h3>
+        <p>
+          Advertising is a paid form of communication used
+          to inform or persuade an audience about a product.
+        </p>
+        <div class="example">
+          Examples: Television commercials, newspaper ads,
+          billboards and online advertisements.
+        </div>
+      </article>
+
+      <article class="method-card">
+        <div class="method-icon">📱</div>
+        <h3>2. Social Media Marketing</h3>
+        <p>
+          Businesses use social media platforms to introduce
+          products, publish promotional content and communicate
+          with potential customers.
+        </p>
+        <div class="example">
+          Examples: Facebook, Instagram, TikTok and YouTube.
+        </div>
+      </article>
+
+      <article class="method-card">
+        <div class="method-icon">🎁</div>
+        <h3>3. Sales Promotion</h3>
+        <p>
+          Sales promotion involves short-term incentives
+          designed to encourage customers to purchase products.
+        </p>
+        <div class="example">
+          Examples: Discounts, coupons, special offers
+          and limited-time deals.
+        </div>
+      </article>
+
+      <article class="method-card">
+        <div class="method-icon">🤝</div>
+        <h3>4. Personal Selling</h3>
+        <p>
+          Personal selling involves direct communication
+          between a salesperson and a potential customer
+          to explain a product and answer questions.
+        </p>
+        <div class="example">
+          Examples: Product demonstrations and sales meetings.
+        </div>
+      </article>
+
+      <article class="method-card">
+        <div class="method-icon">📰</div>
+        <h3>5. Public Relations (PR)</h3>
+        <p>
+          Public relations focuses on developing and maintaining
+          a positive reputation and relationship between a
+          business and the public.
+        </p>
+        <div class="example">
+          Examples: Press releases, media coverage and
+          community activities.
+        </div>
+      </article>
+
+      <article class="method-card">
+        <div class="method-icon">✉️</div>
+        <h3>6. Direct Marketing</h3>
+        <p>
+          Direct marketing communicates promotional messages
+          directly to selected customers without relying
+          entirely on mass media.
+        </p>
+        <div class="example">
+          Examples: Email campaigns, SMS and direct messages
+          with appropriate permission.
+        </div>
+      </article>
+
+      <article class="method-card">
+        <div class="method-icon">⭐</div>
+        <h3>7. Influencer Marketing</h3>
+        <p>
+          Businesses collaborate with content creators who
+          introduce products to their audiences through
+          reviews, demonstrations or sponsored content.
+        </p>
+        <div class="example">
+          Examples: Sponsored Instagram posts and TikTok videos.
+        </div>
+      </article>
+
+      <article class="method-card">
+        <div class="method-icon">🎥</div>
+        <h3>8. Content Marketing</h3>
+        <p>
+          Content marketing uses useful and informative content
+          to educate an audience and develop interest in
+          a business or its products.
+        </p>
+        <div class="example">
+          Examples: Product guides, blogs, videos and tutorials.
+        </div>
+      </article>
+
+      <article class="method-card">
+        <div class="method-icon">🎪</div>
+        <h3>9. Events & Sponsorships</h3>
+        <p>
+          Businesses promote their products by participating
+          in events or supporting activities that connect
+          them with relevant audiences.
+        </p>
+        <div class="example">
+          Examples: Trade shows, exhibitions and sponsored events.
+        </div>
+      </article>
+
+      <article class="method-card">
+        <div class="method-icon">🔗</div>
+        <h3>10. Affiliate Marketing</h3>
+        <p>
+          Affiliate marketing allows individuals or publishers
+          to promote products through tracked links and
+          receive an agreed commission for qualifying sales.
+        </p>
+        <div class="example">
+          Examples: Affiliate links, referral programmes
+          and partner websites.
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- HOW PROMOTION WORKS -->
+
+<section class="section" id="process">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="label">PRACTICAL GUIDE</span>
+      <h2>How Is Product Promotion Done?</h2>
+      <p>
+        A professional product promotion campaign
+        generally follows these steps.
+      </p>
+    </div>
+
+    <div class="steps-grid">
+
+      <div class="step-card">
+        <div class="step-number">1</div>
+        <div>
+          <h3>Understand The Product</h3>
+          <p>
+            Learn about its features, quality, purpose,
+            price and actual benefits.
+          </p>
+        </div>
+      </div>
+
+      <div class="step-card">
+        <div class="step-number">2</div>
+        <div>
+          <h3>Identify The Target Audience</h3>
+          <p>
+            Determine which people are most likely to
+            need or benefit from the product.
+          </p>
+        </div>
+      </div>
+
+      <div class="step-card">
+        <div class="step-number">3</div>
+        <div>
+          <h3>Set Promotional Objectives</h3>
+          <p>
+            Decide whether the campaign aims to increase
+            awareness, generate inquiries or encourage sales.
+          </p>
+        </div>
+      </div>
+
+      <div class="step-card">
+        <div class="step-number">4</div>
+        <div>
+          <h3>Select Promotion Methods</h3>
+          <p>
+            Choose suitable channels such as social media,
+            advertising, content marketing or personal selling.
+          </p>
+        </div>
+      </div>
+
+      <div class="step-card">
+        <div class="step-number">5</div>
+        <div>
+          <h3>Create Promotional Content</h3>
+          <p>
+            Prepare accurate product descriptions, photographs,
+            videos, advertisements and clear messages.
+          </p>
+        </div>
+      </div>
+
+      <div class="step-card">
+        <div class="step-number">6</div>
+        <div>
+          <h3>Launch The Campaign</h3>
+          <p>
+            Publish or distribute the promotional material
+            through the selected communication channels.
+          </p>
+        </div>
+      </div>
+
+      <div class="step-card">
+        <div class="step-number">7</div>
+        <div>
+          <h3>Communicate With Customers</h3>
+          <p>
+            Respond to questions, provide accurate information
+            and direct customers to the appropriate seller.
+          </p>
+        </div>
+      </div>
+
+      <div class="step-card">
+        <div class="step-number">8</div>
+        <div>
+          <h3>Measure The Results</h3>
+          <p>
+            Evaluate reach, engagement, inquiries, conversions
+            and campaign costs to understand performance.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+
+<section class="section benefits-section" id="benefits">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="label">BUSINESS VALUE</span>
+      <h2>Benefits Of Product Promotion</h2>
+      <p>
+        Effective product promotion can provide several
+        advantages to businesses and customers.
+      </p>
+    </div>
+
+    <div class="benefits-grid">
+
+      <article class="benefit-card">
+        <div class="benefit-icon">📢</div>
+        <h3>1. Creates Product Awareness</h3>
+        <p>
+          Helps potential customers learn that a product
+          exists and understand its purpose.
+        </p>
+      </article>
+
+      <article class="benefit-card">
+        <div class="benefit-icon">📈</div>
+        <h3>2. Increases Sales Opportunities</h3>
+        <p>
+          Effective campaigns can attract interested
+          customers and create opportunities for sales.
+        </p>
+      </article>
+
+      <article class="benefit-card">
+        <div class="benefit-icon">🏷️</div>
+        <h3>3. Builds Brand Recognition</h3>
+        <p>
+          Consistent promotional communication can help
+          people recognize and remember a brand.
+        </p>
+      </article>
+
+      <article class="benefit-card">
+        <div class="benefit-icon">👥</div>
+        <h3>4. Reaches Target Customers</h3>
+        <p>
+          Suitable promotional channels help businesses
+          connect with audiences relevant to their products.
+        </p>
+      </article>
+
+      <article class="benefit-card">
+        <div class="benefit-icon">⚖️</div>
+        <h3>5. Explains Product Value</h3>
+        <p>
+          Customers can understand product features,
+          uses and differences before making decisions.
+        </p>
+      </article>
+
+      <article class="benefit-card">
+        <div class="benefit-icon">🏆</div>
+        <h3>6. Supports Competition</h3>
+        <p>
+          Promotion helps businesses communicate their
+          genuine strengths in competitive markets.
+        </p>
+      </article>
+
+      <article class="benefit-card">
+        <div class="benefit-icon">💬</div>
+        <h3>7. Improves Customer Engagement</h3>
+        <p>
+          Interactive promotional activities can create
+          communication between brands and customers.
+        </p>
+      </article>
+
+      <article class="benefit-card">
+        <div class="benefit-icon">🌍</div>
+        <h3>8. Expands Market Reach</h3>
+        <p>
+          Digital channels can help businesses introduce
+          their products to audiences in new locations.
+        </p>
+      </article>
+
+      <article class="benefit-card">
+        <div class="benefit-icon">🔍</div>
+        <h3>9. Provides Market Feedback</h3>
+        <p>
+          Customer responses and campaign results can help
+          businesses improve their products and strategies.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHO BENEFITS -->
+
+<section class="section">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="label">SHARED VALUE</span>
+      <h2>Who Benefits From Product Promotion?</h2>
+      <p>
+        Product promotion can create value for different
+        participants in the marketplace.
+      </p>
+    </div>
+
+    <div class="audience-grid">
+
+      <div class="audience-card">
+        <h3>For Businesses & Companies</h3>
+        <ul>
+          <li>Greater awareness of their products.</li>
+          <li>Opportunities to attract new customers.</li>
+          <li>Better communication of product features.</li>
+          <li>Support for brand recognition.</li>
+          <li>Customer feedback and market insights.</li>
+        </ul>
+      </div>
+
+      <div class="audience-card">
+        <h3>For Customers</h3>
+        <ul>
+          <li>Information about available products.</li>
+          <li>Awareness of product features and uses.</li>
+          <li>Ability to compare available options.</li>
+          <li>Information about genuine special offers.</li>
+          <li>More informed purchasing decisions.</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="responsible">
+      <h3>Responsible Product Promotion</h3>
+      <p>
+        Professional promotion must be honest and transparent.
+        Product claims should be accurate and supported by
+        reliable information. Paid partnerships and sponsored
+        content should be clearly disclosed. Promotional
+        communication should not mislead customers or make
+        unsupported promises.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- OWNER -->
+
+<section class="section owner-section" id="owner">
+  <div class="container">
+
+    <div class="owner-card">
+      <div class="owner-avatar">MU</div>
+
+      <span class="label" style="color:#f5d68f">
+        WEBSITE OWNER
+      </span>
+
+      <h2>Mian Muhammad Umar</h2>
+
+      <p class="owner-title">
+        Owner – Mian Umar Promotions
+      </p>
+
+      <p>
+        Mian Umar Promotions is an educational and
+        informational platform focused on product promotion,
+        marketing methods and business communication.
+        Its objective is to provide clear and useful
+        information about promoting products professionally.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="section contact-section" id="contact">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="label">GET IN TOUCH</span>
+      <h2>Contact Mian Umar Promotions</h2>
+      <p>
+        For business communication, product promotion
+        discussions and general inquiries.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+
+      <div class="contact-card">
+        <h3>Official Contact Information</h3>
+
+        <div class="contact-item">
+          <span class="icon">👤</span>
+          <div>
+            <strong>Owner</strong>
+            <p>Mian Muhammad Umar</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="icon">📧</span>
+          <div>
+            <strong>Email Address</strong>
+            <p>
+              <a href="mailto:mianumar20081@gmail.com">
+                mianumar20081@gmail.com
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="icon">📞</span>
+          <div>
+            <strong>Phone Number</strong>
+            <p>
+              <a href="tel:+923438561880">
+                03438561880
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="icon">🌐</span>
+          <div>
+            <strong>Platform</strong>
+            <p>Mian Umar Promotions</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <h3>Connect On Social Media</h3>
+
+        <p style="color:var(--muted)">
+          Follow the social media profiles associated
+          with Mian Umar.
+        </p>
+
+        <div class="social-links">
+
+          <a href="https://www.facebook.com/"
+             target="_blank" rel="noopener noreferrer">
+            Facebook
+          </a>
+
+          <a href="https://www.instagram.com/mianumar6778/"
+             target="_blank" rel="noopener noreferrer">
+            Instagram
+          </a>
+
+          <a href="https://www.tiktok.com/@mianumar"
+             target="_blank" rel="noopener noreferrer">
+            TikTok
+          </a>
+
+        </div>
+
+        <div class="info-strip">
+          <strong>Social Media Profiles</strong>
+          <p>Facebook: Muhammad Uamr</p>
+          <p>Instagram: @mianumar6778</p>
+          <p>TikTok: @mianumar</p>
+        </div>
+
+        <p style="font-size:12px;color:var(--muted);margin-top:15px">
+          Facebook profile link can be updated with its
+          exact profile URL.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <h3>MIAN UMAR PROMOTIONS</h3>
+    <p>Product Promotion | Marketing Education | Business Awareness</p>
+    <p>Owned by Mian Muhammad Umar</p>
+    <p>© <span id="year"></span> Mian Umar Promotions. All rights reserved.</p>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop"
+  aria-label="Back to top">↑</button>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+  navLinks.classList.toggle("open");
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+  });
+});
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+const backTop = document.getElementById("backTop");
+
+window.addEventListener("scroll", () => {
+  backTop.classList.toggle("show", window.scrollY > 400);
+});
+
+backTop.addEventListener("click", () => {
+  window.scrollTo({top:0,behavior:"smooth"});
+});
+</script>
+
+</body>
+</html>
